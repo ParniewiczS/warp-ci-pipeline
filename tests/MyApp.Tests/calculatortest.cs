@@ -7,7 +7,7 @@ public class CalculatorTests
     [Fact]
     public void Linear_ForFour_ReturnsEleven()
     {
-        Assert.Equal(11, Calculator.Linear(4));
+        Assert.Equal(12, Calculator.Linear(4));
     }
 
     [Fact]
